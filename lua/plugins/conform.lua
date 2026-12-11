@@ -13,9 +13,16 @@ require("conform").setup({
 		json = { "oxfmt" },
 		jsonc = { "oxfmt" },
 		css = { "oxfmt" },
-		htmldjango = { "djlint" },
+		htmldjango = { "djangofmt" },
 		xml = { "prettier" },
 		go = { "gofmt" },
+	},
+	formatters = {
+		djangofmt = {
+			command = "djangofmt",
+			args = { "--stdin-filename", "$FILENAME" },
+			stdin = true,
+		},
 	},
 })
 vim.api.nvim_create_autocmd("BufWritePre", {

@@ -7,11 +7,11 @@ local lsp_servers = {
 	cssls = {},
 	gopls = {},
 	phpactor = {},
-    ts_ls = {},
-    eslint = {},
-    oxfmt = {
-        enabled=false
-    },
+	ts_ls = {},
+	eslint = {},
+	oxfmt = {
+		enabled = false,
+	},
 	oxlint = {
 		root_dir = function(bufnr, on_dir)
 			-- prefer the top-level oxlint config if it exists (monorepo support)
@@ -24,8 +24,8 @@ local lsp_servers = {
 		end,
 		settings = {
 			fixKind = "safe_fix_or_suggestion",
-            typeAware = true,
-            unusedDisableDirectives = "warn",
+			typeAware = true,
+			unusedDisableDirectives = "warn",
 		},
 	},
 	basedpyright = {
@@ -60,7 +60,6 @@ local mason_pkgs = {
 	"oxlint",
 	"prettier",
 	"ruff",
-	"djlint",
 	"gopls",
 }
 local lsp_pkgs = vim.tbl_keys(lsp_servers)
