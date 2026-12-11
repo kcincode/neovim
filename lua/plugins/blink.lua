@@ -1,12 +1,7 @@
 -- INFO: completion engine
 vim.pack.add({
 	{ src = "https://github.com/saghen/blink.lib" },
-	{
-		src = "https://github.com/saghen/blink.cmp",
-		build = function()
-			require("blink.cmp").build():wait(60000)
-		end,
-	},
+	{ src = "https://github.com/saghen/blink.cmp" },
 }, { confirm = false })
 
 require("blink.cmp").setup({
@@ -37,10 +32,6 @@ require("blink.cmp").setup({
 		["<C-k>"] = { "show_signature", "hide_signature", "fallback" },
 	},
 
-	fuzzy = {
-		implementation = "lua",
-	},
-
 	-- cmdline = {
 	-- 	keymap = {
 	-- 		preset = "inherit",
@@ -48,5 +39,5 @@ require("blink.cmp").setup({
 	-- 	},
 	-- },
 
-	sources = { default = { "lsp" } },
+	sources = { default = { "lsp", "path", "buffer", "snippets" } },
 })

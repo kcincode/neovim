@@ -9,9 +9,7 @@ local lsp_servers = {
 	phpactor = {},
 	ts_ls = {},
 	eslint = {},
-	oxfmt = {
-		enabled = false,
-	},
+	oxfmt = {},
 	oxlint = {
 		root_dir = function(bufnr, on_dir)
 			-- prefer the top-level oxlint config if it exists (monorepo support)
@@ -63,7 +61,11 @@ local mason_pkgs = {
 	"gopls",
 }
 local lsp_pkgs = vim.tbl_keys(lsp_servers)
-table.move(lsp_pkgs, 1, #lsp_pkgs, #mason_pkgs + 1, mason_pkgs)
+for _, pkg in ipairs(lsp_pkgs) do
+	if not vim.list_contains(mason_pkgs, pkg) then
+		table.insert(mason_pkgs, pkg)
+	end
+end
 
 require("mason").setup()
 require("mason-lspconfig").setup()

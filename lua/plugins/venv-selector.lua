@@ -5,10 +5,7 @@ vim.pack.add({
 }, { confirm = false })
 
 require("venv-selector").setup({
-	ft = "python", -- Load when opening Python files
-	keys = { { ",v", "<cmd>VenvSelect<cr>" } }, -- Open picker on keymap
-	opts = {
-		options = {}, -- plugin-wide options
-		search = {}, -- custom search definitions
-	},
+	options = {},
+	search = {},
 })
+vim.keymap.set("n", ",v", "<cmd>VenvSelect<cr>", { desc = "Select Python venv" })

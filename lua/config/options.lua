@@ -45,7 +45,7 @@ vim.opt.hlsearch = true
 -- enable break indent
 vim.opt.breakindent = true
 
--- enable line wrapping
+-- don't wrap long lines
 vim.opt.wrap = false
 
 -- Completion menu options
@@ -60,7 +60,7 @@ vim.opt.expandtab = true
 -- vim.opt.textwidth = 120
 vim.opt.colorcolumn = "120"
 
-vim.cmd.filetype("plugin indent on")
+vim.cmd("filetype plugin indent on")
 
 vim.diagnostic.config({
 	signs = {

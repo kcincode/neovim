@@ -1,9 +1,5 @@
 {
   "plugins": {
-    "avante.nvim": {
-      "rev": "0a4f93f779d3e9726904aded429719880b2612c9",
-      "src": "https://github.com/yetone/avante.nvim"
-    },
     "blink.cmp": {
       "rev": "959bbf79a40403f07d64cfc847b9ab6eaf95c77c",
       "src": "https://github.com/saghen/blink.cmp"
@@ -28,10 +24,6 @@
       "rev": "a12fd5672110c8aa7e3c8419e28c96943ca179be",
       "src": "https://github.com/github/copilot.vim"
     },
-    "fff": {
-      "rev": "0ab67dc60a4c013f94ccb96dfe08dd6230e7f185",
-      "src": "https://github.com/dmtrKovalenko/fff"
-    },
     "fzf-lua": {
       "rev": "ded1c96d3d9d74634287d722431c26690968a4bf",
       "src": "https://github.com/ibhagwan/fzf-lua"
@@ -51,18 +43,6 @@
     "mason.nvim": {
       "rev": "12ddd182d9efbdc848b540f16484a583d52da0fb",
       "src": "https://github.com/mason-org/mason.nvim"
-    },
-    "mega.cmdparse": {
-      "rev": "47ea5b1b23059fbb79a8e262002f32e7cd8aed90",
-      "src": "https://github.com/ColinKennedy/mega.cmdparse"
-    },
-    "mega.logging": {
-      "rev": "194ad8c300186e73c3eb1ebeb3ede42eb219be3b",
-      "src": "https://github.com/ColinKennedy/mega.logging"
-    },
-    "nui.nvim": {
-      "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
-      "src": "https://github.com/MunifTanjim/nui.nvim"
     },
     "nvim-lspconfig": {
       "rev": "81878de76c0de4ce289513734ad80c31ec7871b8",
@@ -87,10 +67,6 @@
     "plenary.nvim": {
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
-    },
-    "telescope.nvim": {
-      "rev": "506338434fec5ad19cb1f8d45bf92d66c4917393",
-      "src": "https://github.com/nvim-telescope/telescope.nvim"
     },
     "venv-selector.nvim": {
       "rev": "bcb2f58533c59b01565285eba49693f00bc460f5",
