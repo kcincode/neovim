@@ -3,11 +3,12 @@ vim.pack.add({
 }, { confirm = false })
 require("oil").setup({
 	default_file_explorer = true,
+	watch_for_changes = true,
 	columns = {
 		"icon",
 		-- "permissions",
-		-- "size",
-		-- "mtime",
+		"size",
+		"mtime",
 	},
 	keymaps = {
 		["g?"] = { "actions.show_help", mode = "n" },
